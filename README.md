@@ -6,6 +6,7 @@
 [![Email](https://img.shields.io/badge/Email-ej.pettepher850%40gmail.com-444444?style=flat-square&logo=gmail&logoColor=white)](mailto:ej.pettepher850@gmail.com)
 [![Credential](https://img.shields.io/badge/NBPHE-CPH%20%2323907-2E7D32?style=flat-square)](#background--credentials)
 
+Chattanooga, TN (open to exploring where to land next!)
 ---
 
 ### About
